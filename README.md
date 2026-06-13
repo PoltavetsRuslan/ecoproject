@@ -1,2 +1,1 @@
-# EcoProject
-EcoMonitor - навчальний проект демонстрации SOLID
+EcoMonitor Project - версія README з основної гілки main.
